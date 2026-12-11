@@ -8,7 +8,7 @@ import (
 	"context"
 	"flag"
 
-	"github.com/veristack-ai/face-liveness-api-go/internal/exutil"
+	"github.com/veristack-id/face-liveness-api-go/internal/exutil"
 )
 
 func main() {

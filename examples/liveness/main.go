@@ -14,8 +14,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/veristack-ai/face-liveness-api-go/internal/exutil"
-	"github.com/veristack-ai/face-liveness-api-go/veristack"
+	"github.com/veristack-id/face-liveness-api-go/internal/exutil"
+	"github.com/veristack-id/face-liveness-api-go/veristack"
 )
 
 var label = map[string]string{"live": "LIVE   ", "spoof": "SPOOF  ", "no_face": "NO FACE"}

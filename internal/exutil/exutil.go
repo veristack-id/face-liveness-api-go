@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/veristack-ai/face-liveness-api-go/veristack"
+	"github.com/veristack-id/face-liveness-api-go/veristack"
 )
 
 // Root returns the repository root (the folder with go.mod), so the examples work from
